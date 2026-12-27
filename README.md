@@ -53,7 +53,7 @@ Hello! I'm **Vignanavardhan Vikruthi**, a Computer Science and Engineering stude
 </td>
 
 <td width="35%" align="center" valign="middle">
-<img src="linedin profile.jpeg" width="100%" alt="Vignanavardhan Vikruthi">
+<img src="linedin profile .jpeg" width="100%" alt="Vignanavardhan Vikruthi">
 </td>
 </tr>
 </table>
